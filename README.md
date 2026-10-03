@@ -1,4 +1,3 @@
-# SalineGuard-Embedded-IV-Fluid-Level-Monitoring-Alert-Platform
 # SalineGuard
 ### Embedded IV Fluid Level Monitoring & Alert Platform
 
