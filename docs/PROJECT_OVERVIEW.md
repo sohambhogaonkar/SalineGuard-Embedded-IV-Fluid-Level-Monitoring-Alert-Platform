@@ -39,3 +39,20 @@ IV Fluid Container
  ↓             ↓
 LCD          Buzzer
 Display       Alert
+
+```
+Development Goals
+1. Interface the load cell with the HX711.
+2. Establish reliable sensor calibration.
+3. Interface the HX711 with the PIC16F877A.
+4. Display measured values on the LCD.
+5. Convert measured weight into an estimated fluid level.
+6. Implement configurable low-level alert logic.
+7. Validate the system through controlled testing.
+   
+Project Status
+Current Stage: Prototype Development
+The project is currently being developed and tested incrementally. Hardware integration, calibration, firmware, and testing documentation will be added to the repository as development progresses.
+
+Disclaimer
+SalineGuard is an academic/prototype embedded-systems project and is not a certified medical device. It is not intended for clinical decision-making or direct patient-care use.
