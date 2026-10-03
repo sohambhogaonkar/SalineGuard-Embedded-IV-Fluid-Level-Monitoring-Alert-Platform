@@ -1,0 +1,23 @@
+# Build files
+*.hex
+*.elf
+*.map
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated files
+build/
+dist/
