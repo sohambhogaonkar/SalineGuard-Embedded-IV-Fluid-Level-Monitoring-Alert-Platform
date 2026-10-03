@@ -52,6 +52,7 @@ Development Goals
    
 Project Status
 Current Stage: Prototype Development
+
 The project is currently being developed and tested incrementally. Hardware integration, calibration, firmware, and testing documentation will be added to the repository as development progresses.
 
 Disclaimer
